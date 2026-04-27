@@ -15,7 +15,7 @@ const conexaoBancoDados = TypeOrmModule.forRoot({
     })
 
 @Module({
-  imports: [],
+  imports: [conexaoBancoDados],
   controllers: [AppController],
   providers: [AppService],
 })
