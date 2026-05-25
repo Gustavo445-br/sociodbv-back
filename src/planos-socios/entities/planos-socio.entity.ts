@@ -13,9 +13,6 @@ import { Pagamento } from 'src/pagamentos/entities/pagamento.entity';
 
 @Entity('planos_socios')
 export class PlanoSocio {
-  some(arg0: (planoSocio: any) => boolean) {
-    throw new Error('Method not implemented.');
-  }
 
   @PrimaryGeneratedColumn()
   id!: number;
@@ -50,6 +47,4 @@ export class PlanoSocio {
     nullable: true
   })
   dataFim!: Date;
-  static pagamentos: any;
-
 }

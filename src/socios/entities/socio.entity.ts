@@ -30,8 +30,6 @@ export class Socio {
     planoSocio => planoSocio.socio
   )
   planosSocios!: PlanoSocio[];
-    static pagamentos: any;
-
 }
 
 export { PlanoSocio };

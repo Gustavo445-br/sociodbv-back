@@ -22,7 +22,7 @@ export class Pagamento {
     @JoinColumn({ name: 'id_plano_socio' })
     planoSocio!: PlanoSocio;
 
-    @Column({ name: 'plano_socio' })
+    @Column({ name: 'id_plano_socio' })
     planoSocioId!: number;
 
     @Column({ name: 'valor' })
@@ -36,5 +36,4 @@ export class Pagamento {
 
     @Column({ name: 'mes' })
     mes!: number;
-    planosSocios: any;
 }

@@ -7,8 +7,8 @@ export class CreatePagamentoDto {
     @IsNumber()
     valor!: number;
 
-    @IsDate()
-    data!: Date;
+    @IsString()
+    data!: string;
 
     @IsNumber()
     parcela!: number;
